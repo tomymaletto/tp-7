@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <button onclick="crear()" class="crear">CREAR</button>
+        <button onclick="listar()" class="listar">LISTAR</button>
+        <button onclick="buscar()" class="buscar">BUSCAR</button>
+    </nav>
+    <main>
+        <div id="crear" style="display: none;" class="t1">ACA CREO EL ESTUDIANTE
+            <form>
+                <label for="nombre-apellido">Nombre y Apellido:</label>
+                <input type="text" id="nombre">
+                <br>
+                <label for="nombre-apellido">Curso:</label>
+                <input type="text" id="curso">
+                <br>
+                <label for="nombre-apellido">Nota 1:</label>
+                <input type="number" id="nota1">
+                <br>
+                <label for="nombre-apellido">Nota 2:</label>
+                <input type="number" id="nota2">
+                <br>
+                <label for="nombre-apellido">Nota 3:</label>
+                <input type="number" id="nota3">
+            </form>
+            <button onclick="Enviar()">Enviar </button>
+        </div>
+        <div id="listar" style="display: none;" class="t2">
+            <button onclick="todo()" class="crear">todo</button>
+            <button onclick="curso()" class="listar">x Curso</button>
+            <button onclick="promedio()" class="buscar">x Promedio</button>
+
+            <div id="mTodo"></div>
+            <div id="mCurso">
+                <form action="">
+                    <label for="nombre-apellido">Curso:</label>
+                    <input type="text" id="curso2">
+                </form>
+                <button onclick="mostrarCurso()">Enviar </button>
+                <div id="mmCurso"></div>
+            </div>
+            <div id="mPromedio"></div>
+        </div>
+        <div id="buscar" style="display: none;" class="t3">
+            <button onclick="mejorPromedio()">Mejor Promedio</button>
+            <button onclick="buscarNombre()">Buscar por Nombre</button>
+            <button onclick="infoGeneral()">General</button>
+        
+            <div id="mMejorPromedio"></div>
+            <div id="mBuscarNombre"></div>
+            <div id="mGeneral"></div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

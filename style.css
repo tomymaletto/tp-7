@@ -1,0 +1,167 @@
+/* ---- Reset y fuente ---- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ---- Fondo general ---- */
+body {
+    background: linear-gradient(135deg, #2b5876, #4e4376);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ---- Barra de navegación ---- */
+nav {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+nav button {
+    background: #fff;
+    color: #333;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+nav button:hover {
+    background: #ffcc00;
+    color: #000;
+    transform: scale(1.05);
+}
+
+/* ---- Contenido principal ---- */
+main {
+    margin-top: 40px;
+    width: 90%;
+    max-width: 700px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+    text-align: center;
+}
+
+/* ---- Formularios ---- */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;  /* <-- centra horizontalmente */
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+label {
+    font-weight: 500;
+    margin-top: 5px;
+    width: 100%;
+    text-align: center;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    width: 60%;
+    outline: none;
+    font-size: 1em;
+    text-align: center;
+}
+
+/* ---- Botones ---- */
+button {
+    margin-top: 10px;
+    background: #ffcc00;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* ---- Secciones ---- */
+.t1, .t2, .t3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* ---- Sección "por curso" ---- */
+/* ---- Sección "por curso" ---- */
+#mCurso {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centra todo */
+    justify-content: center;
+    text-align: center;
+}
+
+#mCurso form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+#mCurso label {
+    margin-bottom: 8px;
+}
+
+#mCurso input {
+    width: 60%;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* 🔹 Este es el botón corregido */
+#mCurso button {
+    align-self: center;
+    display: block;
+    margin: 0 auto;       /* <-- centra el botón horizontalmente */
+    margin-top: 10px;
+}
+
+
+/* ---- Resultados ---- */
+#mTodo, #mCurso, #mPromedio, #mMejorPromedio, #mBuscarNombre, #mGeneral {
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 15px;
+    width: 100%;
+    text-align: left;
+}
+
+/* ---- Texto ---- */
+p {
+    margin-bottom: 8px;
+    font-size: 1em;
+    line-height: 1.4em;
+}
+
+/* ---- Animaciones suaves ---- */
+div, form, button {
+    transition: all 0.3s ease;
+}
